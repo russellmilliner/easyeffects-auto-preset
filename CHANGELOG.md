@@ -2,14 +2,14 @@
 
 All notable changes and bumped dependencies for `russellmilliner/easyeffects-auto-preset` are documented in this file.
 
-## [v0.5.5-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5-deps) — 2026-11-21
+## [v0.5.5-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5-deps) — 2026-11-25
 
 ### 📦 Bumped Dependencies (2 packages)
 
 | Package | Previous | Updated | Scope |
 | :--- | :--- | :--- | :--- |
-| `clap` | `4.6.8` | **`4.6.9`** | Direct (`Cargo.toml`) |
-| `clap_derive` | `4.6.8` | **`4.6.9`** | Lockfile (`Cargo.lock`) |
+| `clap` | `4.6.9` | **`4.6.10`** | Direct (`Cargo.toml`) |
+| `clap_builder` | `4.6.7` | **`4.6.10`** | Lockfile (`Cargo.lock`) |
 
 ## [v0.5.5](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5) — 2026-11-15
 
