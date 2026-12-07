@@ -2,20 +2,14 @@
 
 All notable changes and bumped dependencies for `russellmilliner/easyeffects-auto-preset` are documented in this file.
 
-## [v0.5.5-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5-deps) — 2026-12-03
+## [v0.5.5-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5-deps) — 2026-12-07
 
-### 📦 Bumped Dependencies (8 packages)
+### 📦 Bumped Dependencies (2 packages)
 
 | Package | Previous | Updated | Scope |
 | :--- | :--- | :--- | :--- |
-| `anstream` | `1.0.0` | **`1.0.1`** | Lockfile (`Cargo.lock`) |
-| `anstyle` | `1.0.14` | **`1.0.15`** | Lockfile (`Cargo.lock`) |
-| `anstyle-parse` | `1.0.0` | **`1.0.1`** | Lockfile (`Cargo.lock`) |
-| `anstyle-query` | `1.1.5` | **`1.1.6`** | Lockfile (`Cargo.lock`) |
-| `anstyle-wincon` | `3.0.11` | **`3.0.12`** | Lockfile (`Cargo.lock`) |
-| `colorchoice` | `1.0.5` | **`1.0.6`** | Lockfile (`Cargo.lock`) |
-| `windows-link` | `0.2.1` | **`0.101.0`** | Lockfile (`Cargo.lock`) |
-| `windows-sys` | `0.61.2` | **`0.101.0`** | Lockfile (`Cargo.lock`) |
+| `serde_json` | `1.0.154` | **`1.0.157`** | Direct (`Cargo.toml`) |
+| `memchr` | `2.8.3` | **`2.8.4`** | Lockfile (`Cargo.lock`) |
 
 ## [v0.5.5](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5) — 2026-11-15
 
