@@ -2,14 +2,15 @@
 
 All notable changes and bumped dependencies for `russellmilliner/easyeffects-auto-preset` are documented in this file.
 
-## [v0.5.5-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5-deps) — 2026-12-07
+## [v0.5.5-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5-deps) — 2026-12-11
 
-### 📦 Bumped Dependencies (2 packages)
+### 📦 Bumped Dependencies (3 packages)
 
 | Package | Previous | Updated | Scope |
 | :--- | :--- | :--- | :--- |
-| `serde_json` | `1.0.154` | **`1.0.157`** | Direct (`Cargo.toml`) |
-| `memchr` | `2.8.3` | **`2.8.4`** | Lockfile (`Cargo.lock`) |
+| `serde` | `1.0.229` | **`1.0.230`** | Direct (`Cargo.toml`) |
+| `serde_core` | `1.0.229` | **`1.0.230`** | Lockfile (`Cargo.lock`) |
+| `serde_derive` | `1.0.229` | **`1.0.230`** | Lockfile (`Cargo.lock`) |
 
 ## [v0.5.5](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.5) — 2026-11-15
 
