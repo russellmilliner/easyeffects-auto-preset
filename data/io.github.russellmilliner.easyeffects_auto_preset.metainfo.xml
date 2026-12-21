@@ -50,6 +50,11 @@
     <binary>easyeffects-auto-preset-gui</binary>
   </provides>
   <releases>
+    <release version="0.5.6" date="2026-12-21">
+      <description>
+        <p>Update 17 Rust dependencies (clap 4.6.10, serde 1.0.230, serde_json 1.0.157, memchr 2.8.4, anstream 1.0.1) and ship v0.5.5 Priority 1 Gaming detection (Crystal preset override during calls, [GAM] tray badge, bundled Crystal.json).</p>
+      </description>
+    </release>
     <release version="0.5.5" date="2026-11-15">
       <description>
         <p>Add Priority 1 Gaming detection (Steam games, Counter-Strike 2, Proton/Wine, Gamescope, emulators) to keep the output preset on Crystal even while on a voice call, plus a [GAM] tray badge and bundled Crystal preset.</p>
