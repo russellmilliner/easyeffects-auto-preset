@@ -2,13 +2,14 @@
 
 All notable changes and bumped dependencies for `russellmilliner/easyeffects-auto-preset` are documented in this file.
 
-## [v0.5.6-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.6-deps) — 2026-12-26
+## [v0.5.6-deps](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.6-deps) — 2026-12-28
 
-### 📦 Bumped Dependencies (1 package)
+### 📦 Bumped Dependencies (2 packages)
 
 | Package | Previous | Updated | Scope |
 | :--- | :--- | :--- | :--- |
-| `proc-macro2` | `1.0.107` | **`1.0.109`** | Lockfile (`Cargo.lock`) |
+| `proc-macro2` | `1.0.109` | **`1.0.113`** | Lockfile (`Cargo.lock`) |
+| `syn` | `3.0.10` | **`3.0.12`** | Lockfile (`Cargo.lock`) |
 
 ## [v0.5.6](https://github.com/russellmilliner/easyeffects-auto-preset/releases/tag/v0.5.6) — 2026-12-21
 
